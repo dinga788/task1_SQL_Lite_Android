@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Database Demo</string>
+    <string name="app_title">SQLite Key-Value Store</string>
+    <string name="key_label">Key:</string>
+    <string name="key_hint">Введите ключ</string>
+    <string name="value_label">Value:</string>
+    <string name="value_hint">Введите значение</string>
+    <string name="insert_button">Insert</string>
+    <string name="select_button">Select</string>
+    <string name="update_button">Update</string>
+    <string name="delete_button">Delete</string>
+    <string name="result_label">Result:</string>
+
+    <string name="confirm_delete">Подтверждение удаления</string>
+    <string name="delete_message">Вы уверены, что хотите удалить запись с ключом "%s"?</string>
+    <string name="error_title">Ошибка</string>
+    <string name="key_exists">Ключ "%s" уже существует!</string>
+    <string name="key_not_found">Ключ "%s" не найден!</string>
+    <string name="insert_success">Запись успешно добавлена</string>
+    <string name="select_success">Значение для ключа "%s": %s</string>
+    <string name="update_success">Значение для ключа "%s" обновлено</string>
+    <string name="delete_success">Запись с ключом "%s" удалена</string>
+    <string name="empty_key">Пожалуйста, введите ключ</string>
+    <string name="empty_value">Пожалуйста, введите значение</string>
+</resources>
